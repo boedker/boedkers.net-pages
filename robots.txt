@@ -1,0 +1,4 @@
+# Site is not public yet: block all crawlers.
+# Remove the Disallow rule (or replace this file) when ready to be indexed.
+User-agent: *
+Disallow: /
